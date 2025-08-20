@@ -1,0 +1,7 @@
+langchain
+langchain_community
+youtube-transcript-api
+openai
+fastapi
+pydot
+graphviz
